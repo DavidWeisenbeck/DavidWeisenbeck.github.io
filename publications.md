@@ -12,6 +12,22 @@ title: David Weisenbeck
 
 [ORCiD](https://orcid.org/0000-0002-1778-5380)
 
+### Journal Covers
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 24px;">
+  
+  <div style="flex: 1; min-width: 280px;">
+    <iframe src="https://www.eaglehill.us/SENAonline/images/SENA-Front-Cover-24-1.jpg" width="100%" height="450px" style="border: 1px solid #373737;"></iframe>
+    <p style="margin-top: 10px;">Southeastern Naturalist 24(1)</p>
+  </div>
+
+  <div style="flex: 1; min-width: 280px;">
+    <iframe src="https://www.eaglehill.us/URNAonline2/img-covers/073-Turso-cover.png" width="100%" height="450px" style="border: 1px solid #373737;"></iframe>
+    <p style="margin-top: 10px;">Urban Naturalist 73</p>
+  </div>
+
+</div>
+
 ### List of Publications
 Click on the links to open paper pdfs
 
