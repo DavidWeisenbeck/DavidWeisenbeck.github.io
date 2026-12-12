@@ -17,13 +17,13 @@ title: David Weisenbeck
 <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 24px;">
   
   <div style="flex: 1; min-width: 280px;">
-    <iframe src="files/SENA-Front-Cover-24-1.jpg" width="100%" height="450px" style="border: 1px solid #373737;"></iframe>
-    <p style="margin-top: 10px;">[Southeastern Naturalist 24(1)](https://www.eaglehill.us/SENAonline/TOCs/sena-v24-n1-2025.shtml)</p>
+    <img src="files/SENA-Front-Cover-24-1.jpg" width="100%" height="450px" style="border: 1px solid #373737;"></img>
+    <p style="margin-top: 10px;"> <a href="https://www.eaglehill.us/SENAonline/TOCs/sena-v24-n1-2025.shtml">Southeastern Naturalist 24(1)</p>
   </div>
 
   <div style="flex: 1; min-width: 280px;">
-    <iframe src="files/Urban_naturalist_073-cover.png" width="100%" height="450px" style="border: 1px solid #373737;"></iframe>
-    <p style="margin-top: 10px;">[Urban Naturalist 73](https://www.eaglehill.us/URNAonline2/access-pages/073-Turso-accesspage.shtml)</p>
+    <img src="files/Urban_naturalist_073-cover.png" width="100%" height="450px" style="border: 1px solid #373737;"></img>
+    <p style="margin-top: 10px;"> <a href="https://www.eaglehill.us/URNAonline2/access-pages/073-Turso-accesspage.shtml">Urban Naturalist 73</a> </p>
   </div>
 
 </div>
