@@ -18,12 +18,12 @@ title: David Weisenbeck
   
   <div style="flex: 1; min-width: 280px;">
     <img src="files/SENA-Front-Cover-24-1.jpg" alt="Journal cover of Southeastern Naturalist featuring a hybrid treefrog" style="width: 100%; height: auto; display: block; border: 1px solid #373737;" />
-    <p style="margin-top: 10px;"><a href="https://www.eaglehill.us/SENAonline/TOCs/sena-v24-n1-2025.shtml">Southeastern Naturalist 24(1) </a></p>
+    <p style="margin-top: 10px; text-align: center;"><a href="https://www.eaglehill.us/SENAonline/TOCs/sena-v24-n1-2025.shtml">Southeastern Naturalist 24(1) </a></p>
   </div>
 
   <div style="flex: 1; min-width: 280px;">
     <img src="files/Urban_naturalist_073-cover.png" alt="Journal cover of Urban Naturalist featuring an Atlantic Coast Leopard Frog" style="width: 100%; height: auto; display: block; border: 1px solid #373737;" />
-    <p style="margin-top: 10px;"><a href="https://www.eaglehill.us/URNAonline2/access-pages/073-Turso-accesspage.shtml">Urban Naturalist 73</a></p>
+    <p style="margin-top: 10px; text-align: center;"><a href="https://www.eaglehill.us/URNAonline2/access-pages/073-Turso-accesspage.shtml">Urban Naturalist 73</a></p>
   </div>
 
 </div>
