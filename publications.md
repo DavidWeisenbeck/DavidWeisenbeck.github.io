@@ -45,14 +45,14 @@ Donohue, M.E., Absangba, A.E., Noromalala, E., **Weisenbeck, D.R.**, Stumpf, R.M
 Batist, C.H., Bliss, M., **Weisenbeck, D.R.**, Rafamantanantsoa, R., Razafindrakoto, G., Ranaivosolo, J.W., Jean 
 Baptiste, V., Wright, P.C., & M.E. Donohue. 2023. Updated lemur species ranges in Madagascar’s Corridor Forestier d'Ambositra Vondrozo (COFAV). *Folia Primatologica* 94(4–6): 207–223. https://doi.org/10.1163/14219980-bja10012 [(PDF)](files/batist_etal_2023_foliaprimatologica.pdf)
 
-Weisenbeck, D.R., Nelson, E.M., & D.S. McLeod. (2022). Herpetological Inventory at Sweet’s Farm in Highland 
-County, Virginia. Banisteria 56: 118–136. [(PDF)](files/Banisteria_56_Weisenbeck_et_al_Herp_Survey_Sweets_Farm.pdf)
+**Weisenbeck, D.R.**, Nelson, E.M., & D.S. McLeod. (2022). Herpetological Inventory at Sweet’s Farm in Highland 
+County, Virginia. *Banisteria* 56: 118–136. [(PDF)](files/Banisteria_56_Weisenbeck_et_al_Herp_Survey_Sweets_Farm.pdf)
 
-Graziano, M., Weisenbeck, D.R., & D.S. McLeod. (2019). A herpetological survey of the Edith J. Carrier 
-Arboretum at James Madison University (Harrisonburg, Virginia). Catesbeiana 39(2): 97-102. [(PDF)](files/cat39n2_ejc_arboretum_survey.pdf)
+Graziano, M., **Weisenbeck, D.R.**, & D.S. McLeod. (2019). A herpetological survey of the Edith J. Carrier 
+Arboretum at James Madison University (Harrisonburg, Virginia). *Catesbeiana* 39(2): 97-102. [(PDF)](files/cat39n2_ejc_arboretum_survey.pdf)
 
-Weisenbeck, D.R., Graziano, M.J., & A.M. Pahides. (2019). County Record Confirmation: Lithobates palustris 
-(Pickerel Frog) Virginia: Greene Co. Catesbeiana 39(1): 28. [(PDF)](files/Weisenbeck_etal_palustris_catesbeiana_Greene.pdf)
+**Weisenbeck, D.R.**, Graziano, M.J., & A.M. Pahides. (2019). County Record Confirmation: *Lithobates palustris* 
+(Pickerel Frog) Virginia: Greene Co. *Catesbeiana* 39(1): 28. [(PDF)](files/Weisenbeck_etal_palustris_catesbeiana_Greene.pdf)
 
 **Weisenbeck, D.R.**, & Graziano, M.J. 2019. Geographic distribution: *Terrapene carolina carolina* (Eastern Box Turtle) USA: Virginia: Greene Co. *Herpetological Review* 50(2): 327. [(PDF)](files/June_2019_HR_Geographic_Distribution_Terrapenecarolina.pdf)
 
