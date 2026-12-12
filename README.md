@@ -1,8 +1,3 @@
-Markdown
----
-layout: default
-title: David Weisenbeck
----
 
 # David Weisenbeck
 
