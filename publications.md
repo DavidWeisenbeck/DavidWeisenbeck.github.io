@@ -1,3 +1,10 @@
+---
+layout: default
+title: David Weisenbeck
+---
+
+{% include nav.html %}
+
 ## Publications
 
 # Useful links:
