@@ -32,17 +32,23 @@ title: David Weisenbeck
 ### List of Publications
 Click on the links to open paper pdfs
 
-**Weisenbeck, D.R.** 2026. Unusually high herpetofaunal species richness at Arch of the Nottoway Wildlife Management Area in Sussex County, Virginia. *Banisteria* 61:13–44. [(PDF)](files/Banisteria_61_02_Weisenbeck_Herpetofauna_Arch_Nottoway_WMA.pdf)
+**Weisenbeck, D.R.** 2026. Unusually high herpetofaunal species richness at Arch of the Nottoway Wildlife Management Area in Sussex County, Virginia. *Banisteria* 61: 13–44. [(PDF)](files/Banisteria_61_02_Weisenbeck_Herpetofauna_Arch_Nottoway_WMA.pdf)
 
 **Weisenbeck, D.R.**, Martin, M.D., Hall, B.J., Jackson, C.C., & B.L. Stuart. 2025. Molecular and acoustical 
-verification of hybrids of Cope’s Gray Treefrogs (*Dryophytes chrysoscelis*) and Pine Woods Treefrogs (*Dryophytes femoralis*) in Virginia and North Carolina. *Southeastern Naturalist* 24(1):83–96. https://doi.org/10.1656/058.024.0107 [(PDF)](files/weisenbeck_etal_2025_southeasternnaturalist.pdf)
+verification of hybrids of Cope’s Gray Treefrogs (*Dryophytes chrysoscelis*) and Pine Woods Treefrogs (*Dryophytes femoralis*) in Virginia and North Carolina. *Southeastern Naturalist* 24(1): 83–96. https://doi.org/10.1656/058.024.0107 [(PDF)](files/weisenbeck_etal_2025_southeasternnaturalist.pdf)
 
-Donohue, M.E., Absangba, A.E., Noromalala, E., **Weisenbeck, D.R.**, Stumpf, R.M., Wright, P.C., & A. Lamb. 2015. Why didn’t the sifaka cross the road? Divergence of Propithecus edwardsi gut microbiomes across geographic barriers in Ranomafana National Park, Madagascar. American Journal of Primatology 87(2):e23732. https://doi.org/10.1002/ajp.23732 [(PDF)](files/AmericanJPrimatol-2025-Donohue-WhyDidnttheSifakaCrosstheRoadDivergenceofPropithecusedwardsiGut.pdf)
+Donohue, M.E., Absangba, A.E., Noromalala, E., **Weisenbeck, D.R.**, Stumpf, R.M., Wright, P.C., & A. Lamb. 2015. Why didn’t the sifaka cross the road? Divergence of Propithecus edwardsi gut microbiomes across geographic barriers in Ranomafana National Park, Madagascar. American Journal of Primatology 87(2): e23732. https://doi.org/10.1002/ajp.23732 [(PDF)](files/AmericanJPrimatol-2025-Donohue-WhyDidnttheSifakaCrosstheRoadDivergenceofPropithecusedwardsiGut.pdf)
 
-**Weisenbeck, D.R.**, & Graziano, M.J. 2019. Geographic distribution: *Terrapene carolina carolina* (Eastern Box Turtle) USA: Virginia: Greene Co. *Herpetological Review* 50(2):327. [(PDF)](files/June_2019_HR_Geographic_Distribution_Terrapenecarolina.pdf)
+**Weisenbeck, D.R.** 2023. *Lithobates palustris* (Pickerel Frog): Interspecific necrophilic amplexus. 
+*Herpetological Review* 54(2): 271. [(PDF)](files/weisenbeck_2023_herpreview.pdf)
 
-**Weisenbeck, D.R.**, & Graziano, M.J. 2019. Geographic distribution: *Hyla versicolor* (Gray Treefrog) USA: Virginia: Madison Co. *Herpetological Review* 50(2):322. [(PDF)](files/June_2019_HR_Geographic_Distribution_hylaversicolor.pdf)
+Batist, C.H., Bliss, M., **Weisenbeck, D.R.**, Rafamantanantsoa, R., Razafindrakoto, G., Ranaivosolo, J.W., Jean 
+Baptiste, V., Wright, P.C., & M.E. Donohue. 2023. Updated lemur species ranges in Madagascar’s Corridor Forestier d'Ambositra Vondrozo (COFAV). *Folia Primatologica* 94(4–6): 207–223. https://doi.org/10.1163/14219980-bja10012 [(PDF)](files/batist_etal_2023_foliaprimatologica.pdf)
 
-Graziano, M.J., & **Weisenbeck, D.R.** 2019. Geographic distribution: *Hyla versicolor* (Gray Treefrog) USA: Virginia: Greene Co. *Herpetological Review* 50(2):322. [(PDF)](files/June_2019_HR_Geographic_Distribution_hylaversicolor.pdf)
+**Weisenbeck, D.R.**, & Graziano, M.J. 2019. Geographic distribution: *Terrapene carolina carolina* (Eastern Box Turtle) USA: Virginia: Greene Co. *Herpetological Review* 50(2): 327. [(PDF)](files/June_2019_HR_Geographic_Distribution_Terrapenecarolina.pdf)
 
-Graziano, M.J., & **Weisenbeck, D.R.** 2019. Geographic distribution: *Anaxyrus americanus* (American Toad) USA: Virginia: Greene Co. *Herpetological Review* 50(2):321. [(PDF)](files/June_2019_HR_Geographic_Distribution_anaxyrusamericanus.pdf)
+**Weisenbeck, D.R.**, & Graziano, M.J. 2019. Geographic distribution: *Hyla versicolor* (Gray Treefrog) USA: Virginia: Madison Co. *Herpetological Review* 50(2): 322. [(PDF)](files/June_2019_HR_Geographic_Distribution_hylaversicolor.pdf)
+
+Graziano, M.J., & **Weisenbeck, D.R.** 2019. Geographic distribution: *Hyla versicolor* (Gray Treefrog) USA: Virginia: Greene Co. *Herpetological Review* 50(2): 322. [(PDF)](files/June_2019_HR_Geographic_Distribution_hylaversicolor.pdf)
+
+Graziano, M.J., & **Weisenbeck, D.R.** 2019. Geographic distribution: *Anaxyrus americanus* (American Toad) USA: Virginia: Greene Co. *Herpetological Review* 50(2): 321. [(PDF)](files/June_2019_HR_Geographic_Distribution_anaxyrusamericanus.pdf)
