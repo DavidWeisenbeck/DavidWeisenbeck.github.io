@@ -18,7 +18,7 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-bottom: 24px;">
   
   <div style="flex: 1; min-width: 220px;">
-    <img src="files/ACLF_NewCastleCoDE.jpeg" alt="A hybrid of a Cope's Gray Treefrog and Pine Woods Treefrog" style="width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid #373737;" />
+    <img src="files/ACLF_NewCastleCoDE.jpeg" alt="A male Atlantic Coast Leopard Frog sits in the water. The reflection of a bridge overhead is visible." style="width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid #373737;" />
   </div>
 
   <div style="flex: 2; min-width: 260px;">
