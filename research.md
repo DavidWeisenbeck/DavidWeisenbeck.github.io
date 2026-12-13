@@ -11,6 +11,17 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
 
 ### Urban Evolution
 
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-bottom: 24px;">
+  
+  <div style="flex: 1; min-width: 220px;">
+    <img src="files/nyc_skyline_Astoria.jpeg" alt="A sunset over the Manhattan skyline as seen from Astoria." style="width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid #373737;" />
+  </div>
+
+  <div style="flex: 2; min-width: 260px;">
+    <p style="margin: 0;"> Cities.</p>
+  </div>
+
+</div>
 
 
 ### Conservation Genomics
