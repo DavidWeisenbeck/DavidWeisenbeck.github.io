@@ -17,7 +17,7 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
   </div>
 
   <div style="flex: 2; min-width: 260px;">
-    <p style="margin: 0;"> While I work with many frog species, one gets more attention than the others: the Atlantic Coast Leopard Frog (<i>Lithobates kauffeldi</i>). Described as a new species from Staten Island in 2014, they are a symbol of New York City's urban biodiversity. Sadly, these frogs face real threats and are now listed as endangered in New York, Pennsylvania, and (soon) Connecticut. </p>
+    <p style="margin: 0;"> While I work with many species, one gets more attention than the others: the Atlantic Coast Leopard Frog (<i>Lithobates kauffeldi</i>). Described as a new species from Staten Island in 2014, they are a symbol of New York City's urban biodiversity. Sadly, these frogs face real threats and are now listed as endangered in New York, Pennsylvania, and (soon) Connecticut. </p>
   </div>
 
 </div>
