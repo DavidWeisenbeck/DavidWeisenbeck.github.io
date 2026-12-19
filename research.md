@@ -18,7 +18,7 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
   </div>
 
   <div style="flex: 2; min-width: 260px;">
-    <p style="margin: 0;"> Cities.</p>
+    <p style="margin: 0;"> Cities fundamentally shape the way animals move, use their environments, and interact. My research explores the way cities shape the evolutionary trajectories and demographics of wild animal populations. Currently, I am exploring the role of urbanization in shaping patterns of gene flow, genetic diversity, and evolutionary trajectories in leopard frogs around the northeastern United States. </p>
   </div>
 
 </div>
@@ -33,7 +33,7 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
   </div>
 
   <div style="flex: 2; min-width: 260px;">
-    <p style="margin: 0;"> Conservation.</p>
+    <p style="margin: 0;"> Genomes are a powerful tool for conservation. </p>
   </div>
 
 </div>
@@ -47,7 +47,7 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
   </div>
 
   <div style="flex: 2; min-width: 260px;">
-    <p style="margin: 0;"> Hybridization plays an underappreciated role in evolution across the Tree of Life.</p>
+    <p style="margin: 0;"> Hybridization plays an underappreciated role in evolution across the Tree of Life. I use a combination of bioacoustics and genomics to understand the nature, causes, and evolutionary consequences of hybridization in  </p>
   </div>
 
 </div>
