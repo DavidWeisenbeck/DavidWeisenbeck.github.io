@@ -47,7 +47,7 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
   </div>
 
   <div style="flex: 2; min-width: 260px;">
-    <p style="margin: 0;"> Hybridization plays an underappreciated role in evolution across the Tree of Life. I use a combination of bioacoustics and genomics to understand the nature, causes, and evolutionary consequences of hybridization in wild animal populations. I used molecular data to document hybridization between the Cope's Gray Treefrog (*Dryophytes chrysoscelis*) and Pine Woods Treefrog (*Dryophytes femoralis*) and showed that hybrids have a breakdown in the structure of their mating calls. I am currently working to characterize patterns of hybridization between leopard frog species in the northeastern United States and understand how hybridization has shaped the evolutionary relationships between leopard frogs through deep time. </p>
+    <p style="margin: 0;"> Hybridization plays an underappreciated role in evolution across the Tree of Life. I use a combination of bioacoustics and genomics to understand the nature, causes, and evolutionary consequences of hybridization in wild animal populations. I used molecular data to document hybridization between the Cope's Gray Treefrog (<i>Dryophytes chrysoscelis</i>) and Pine Woods Treefrog *(<i>Dryophytes femoralis</i>) and showed that hybrids have a breakdown in the structure of their mating calls. I am currently working to characterize patterns of hybridization between leopard frog species in the northeastern United States and understand how hybridization has shaped the evolutionary relationships between leopard frogs through deep time. </p>
   </div>
 
 </div>
