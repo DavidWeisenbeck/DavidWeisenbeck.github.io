@@ -47,7 +47,7 @@ I use genomics to uncover the evolutionary history, and assess the conservation 
   </div>
 
   <div style="flex: 2; min-width: 260px;">
-    <p style="margin: 0;"> Hybridization plays an underappreciated role in evolution across the Tree of Life. I use a combination of bioacoustics and genomics to understand the nature, causes, and evolutionary consequences of hybridization in  </p>
+    <p style="margin: 0;"> Hybridization plays an underappreciated role in evolution across the Tree of Life. I use a combination of bioacoustics and genomics to understand the nature, causes, and evolutionary consequences of hybridization in wild animal populations.  </p>
   </div>
 
 </div>
